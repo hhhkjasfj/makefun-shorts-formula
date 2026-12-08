@@ -1,0 +1,1 @@
+{"description":"A small program that outputs a reusable AI Shorts formula: hook, captions and retention.","engines":{"node":">=22"},"license":"MIT","name":"ai-shorts-formula","scripts":{"build":"tsc --noEmit","start":"node main.ts"},"type":"module","version":"1.0.0"}
